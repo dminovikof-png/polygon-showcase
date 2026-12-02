@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "exam": {
+  "minTrades": 30,
+  "siblingsBeatShare": 0.5,
+  "holdoutMinT": 0,
+  "mcMaxNotWorse": 0.05
+ },
+ "promote": {
+  "minDays": 90,
+  "minTrades": 10
+ },
+ "remove": {
+  "bandFromTrade": 5,
+  "ddFactor": 1.5,
+  "maxPaperDays": 365
+ }
+}

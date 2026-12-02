@@ -1,0 +1,1607 @@
+{
+ "version": 2,
+ "exchange": "binance",
+ "symbols": [
+  "BTCUSDT",
+  "ETHUSDT",
+  "BNBUSDT",
+  "XRPUSDT",
+  "SOLUSDT",
+  "TRXUSDT",
+  "ZECUSDT",
+  "DOGEUSDT",
+  "LINKUSDT",
+  "ADAUSDT",
+  "XLMUSDT",
+  "BCHUSDT",
+  "NEARUSDT",
+  "LTCUSDT",
+  "UNIUSDT",
+  "AVAXUSDT",
+  "SUIUSDT",
+  "HBARUSDT",
+  "SHIBUSDT",
+  "QNTUSDT"
+ ],
+ "coinsSource": {
+  "source": "CoinGecko /coins/markets (market_cap_desc) + Binance spot USDT, история 1d ≥ 3 лет",
+  "at": "2026-12-01"
+ },
+ "maxBars": 20000,
+ "costs": {
+  "feePct": 0.1,
+  "slipPct": 0.05
+ },
+ "ideas": [
+  {
+   "key": "sma_trend",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 200
+    },
+    {
+     "period": 150
+    },
+    {
+     "period": 300
+    }
+   ]
+  },
+  {
+   "key": "sma_trend",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 200
+    },
+    {
+     "period": 150
+    },
+    {
+     "period": 300
+    }
+   ]
+  },
+  {
+   "key": "sma_cross",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 20,
+     "slow": 50
+    },
+    {
+     "fast": 15,
+     "slow": 50
+    },
+    {
+     "fast": 30,
+     "slow": 50
+    },
+    {
+     "fast": 20,
+     "slow": 38
+    },
+    {
+     "fast": 20,
+     "slow": 75
+    }
+   ]
+  },
+  {
+   "key": "sma_cross",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 20,
+     "slow": 50
+    },
+    {
+     "fast": 15,
+     "slow": 50
+    },
+    {
+     "fast": 30,
+     "slow": 50
+    },
+    {
+     "fast": 20,
+     "slow": 38
+    },
+    {
+     "fast": 20,
+     "slow": 75
+    }
+   ]
+  },
+  {
+   "key": "rsi_revert",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "low": 30,
+     "high": 55
+    },
+    {
+     "period": 11,
+     "low": 30,
+     "high": 55
+    },
+    {
+     "period": 21,
+     "low": 30,
+     "high": 55
+    },
+    {
+     "period": 14,
+     "low": 23,
+     "high": 55
+    },
+    {
+     "period": 14,
+     "low": 45,
+     "high": 55
+    }
+   ]
+  },
+  {
+   "key": "rsi_revert",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "low": 30,
+     "high": 55
+    },
+    {
+     "period": 11,
+     "low": 30,
+     "high": 55
+    },
+    {
+     "period": 21,
+     "low": 30,
+     "high": 55
+    },
+    {
+     "period": 14,
+     "low": 23,
+     "high": 55
+    },
+    {
+     "period": 14,
+     "low": 45,
+     "high": 55
+    }
+   ]
+  },
+  {
+   "key": "donchian",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "enter": 55,
+     "exit": 20
+    },
+    {
+     "enter": 41,
+     "exit": 20
+    },
+    {
+     "enter": 83,
+     "exit": 20
+    },
+    {
+     "enter": 55,
+     "exit": 15
+    },
+    {
+     "enter": 55,
+     "exit": 30
+    }
+   ]
+  },
+  {
+   "key": "donchian",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "enter": 55,
+     "exit": 20
+    },
+    {
+     "enter": 41,
+     "exit": 20
+    },
+    {
+     "enter": 83,
+     "exit": 20
+    },
+    {
+     "enter": 55,
+     "exit": 15
+    },
+    {
+     "enter": 55,
+     "exit": 30
+    }
+   ]
+  },
+  {
+   "key": "donchian_adx",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "channel": 24,
+     "adx_min": 25,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 18,
+     "adx_min": 25,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 36,
+     "adx_min": 25,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 24,
+     "adx_min": 19,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 24,
+     "adx_min": 38,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    }
+   ]
+  },
+  {
+   "key": "donchian_adx",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "channel": 24,
+     "adx_min": 25,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 18,
+     "adx_min": 25,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 36,
+     "adx_min": 25,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 24,
+     "adx_min": 19,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    },
+    {
+     "channel": 24,
+     "adx_min": 38,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 42
+    }
+   ]
+  },
+  {
+   "key": "bull_rider",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "channel": 55,
+     "ema": 200,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 41,
+     "ema": 200,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 83,
+     "ema": 200,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 55,
+     "ema": 150,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 55,
+     "ema": 300,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    }
+   ]
+  },
+  {
+   "key": "bull_rider",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "channel": 55,
+     "ema": 200,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 41,
+     "ema": 200,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 83,
+     "ema": 200,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 55,
+     "ema": 150,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    },
+    {
+     "channel": 55,
+     "ema": 300,
+     "stop": 2,
+     "trail": 3,
+     "maxBars": 126
+    }
+   ]
+  },
+  {
+   "key": "ema_pullback",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 50,
+     "slow": 200,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 38,
+     "slow": 200,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 75,
+     "slow": 200,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 50,
+     "slow": 150,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 50,
+     "slow": 300,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    }
+   ]
+  },
+  {
+   "key": "ema_pullback",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 50,
+     "slow": 200,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 38,
+     "slow": 200,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 75,
+     "slow": 200,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 50,
+     "slow": 150,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    },
+    {
+     "fast": 50,
+     "slow": 300,
+     "rsi_lo": 40,
+     "rsi_hi": 50,
+     "stop": 1,
+     "take": 2
+    }
+   ]
+  },
+  {
+   "key": "trend_votes",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "min_votes": 3
+    },
+    {
+     "min_votes": 2
+    },
+    {
+     "min_votes": 5
+    }
+   ]
+  },
+  {
+   "key": "trend_votes",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "min_votes": 3
+    },
+    {
+     "min_votes": 2
+    },
+    {
+     "min_votes": 5
+    }
+   ]
+  },
+  {
+   "key": "er_regime",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 30,
+     "warmup": 100,
+     "rank": 0.9
+    },
+    {
+     "period": 23,
+     "warmup": 100,
+     "rank": 0.9
+    },
+    {
+     "period": 45,
+     "warmup": 100,
+     "rank": 0.9
+    },
+    {
+     "period": 30,
+     "warmup": 75,
+     "rank": 0.9
+    },
+    {
+     "period": 30,
+     "warmup": 150,
+     "rank": 0.9
+    }
+   ]
+  },
+  {
+   "key": "er_regime",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 30,
+     "warmup": 100,
+     "rank": 0.9
+    },
+    {
+     "period": 23,
+     "warmup": 100,
+     "rank": 0.9
+    },
+    {
+     "period": 45,
+     "warmup": 100,
+     "rank": 0.9
+    },
+    {
+     "period": 30,
+     "warmup": 75,
+     "rank": 0.9
+    },
+    {
+     "period": 30,
+     "warmup": 150,
+     "rank": 0.9
+    }
+   ]
+  },
+  {
+   "key": "mrbb",
+   "tf": "1h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "k": 2.5,
+     "rsi_level": 25,
+     "adx_max": 25,
+     "stop": 1.5
+    },
+    {
+     "k": 1.88,
+     "rsi_level": 25,
+     "adx_max": 25,
+     "stop": 1.5
+    },
+    {
+     "k": 3.75,
+     "rsi_level": 25,
+     "adx_max": 25,
+     "stop": 1.5
+    },
+    {
+     "k": 2.5,
+     "rsi_level": 19,
+     "adx_max": 25,
+     "stop": 1.5
+    },
+    {
+     "k": 2.5,
+     "rsi_level": 38,
+     "adx_max": 25,
+     "stop": 1.5
+    }
+   ]
+  },
+  {
+   "key": "range_fader",
+   "tf": "1h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "rsi_level": 10,
+     "atr_max": 1,
+     "stop": 1.5,
+     "maxBars": 48
+    },
+    {
+     "rsi_level": 8,
+     "atr_max": 1,
+     "stop": 1.5,
+     "maxBars": 48
+    },
+    {
+     "rsi_level": 15,
+     "atr_max": 1,
+     "stop": 1.5,
+     "maxBars": 48
+    },
+    {
+     "rsi_level": 10,
+     "atr_max": 0.75,
+     "stop": 1.5,
+     "maxBars": 48
+    },
+    {
+     "rsi_level": 10,
+     "atr_max": 1.5,
+     "stop": 1.5,
+     "maxBars": 48
+    }
+   ]
+  },
+  {
+   "key": "down_streak",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "k": 3,
+     "hold": 1
+    },
+    {
+     "k": 2,
+     "hold": 1
+    },
+    {
+     "k": 5,
+     "hold": 1
+    },
+    {
+     "k": 3,
+     "hold": 2
+    }
+   ]
+  },
+  {
+   "key": "down_streak",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "k": 3,
+     "hold": 1
+    },
+    {
+     "k": 2,
+     "hold": 1
+    },
+    {
+     "k": 5,
+     "hold": 1
+    },
+    {
+     "k": 3,
+     "hold": 2
+    }
+   ]
+  },
+  {
+   "key": "candle_patterns",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "hold": 5
+    },
+    {
+     "hold": 4
+    },
+    {
+     "hold": 8
+    }
+   ]
+  },
+  {
+   "key": "candle_patterns",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "hold": 5
+    },
+    {
+     "hold": 4
+    },
+    {
+     "hold": 8
+    }
+   ]
+  },
+  {
+   "key": "macd_cross",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 12,
+     "slow": 26,
+     "signal": 9
+    },
+    {
+     "fast": 9,
+     "slow": 26,
+     "signal": 9
+    },
+    {
+     "fast": 18,
+     "slow": 26,
+     "signal": 9
+    },
+    {
+     "fast": 12,
+     "slow": 20,
+     "signal": 9
+    },
+    {
+     "fast": 12,
+     "slow": 39,
+     "signal": 9
+    }
+   ]
+  },
+  {
+   "key": "macd_cross",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 12,
+     "slow": 26,
+     "signal": 9
+    },
+    {
+     "fast": 9,
+     "slow": 26,
+     "signal": 9
+    },
+    {
+     "fast": 18,
+     "slow": 26,
+     "signal": 9
+    },
+    {
+     "fast": 12,
+     "slow": 20,
+     "signal": 9
+    },
+    {
+     "fast": 12,
+     "slow": 39,
+     "signal": 9
+    }
+   ]
+  },
+  {
+   "key": "alt_btc_sma",
+   "tf": "1D",
+   "side": "long",
+   "pair": true,
+   "variants": [
+    {
+     "period": 100
+    },
+    {
+     "period": 75
+    },
+    {
+     "period": 150
+    }
+   ]
+  },
+  {
+   "key": "alt_btc_sma",
+   "tf": "4h",
+   "side": "long",
+   "pair": true,
+   "variants": [
+    {
+     "period": 100
+    },
+    {
+     "period": 75
+    },
+    {
+     "period": 150
+    }
+   ]
+  },
+  {
+   "key": "alt_btc_votes",
+   "tf": "1D",
+   "side": "long",
+   "pair": true,
+   "variants": [
+    {
+     "min_votes": 3
+    },
+    {
+     "min_votes": 2
+    },
+    {
+     "min_votes": 5
+    }
+   ]
+  },
+  {
+   "key": "alt_btc_votes",
+   "tf": "4h",
+   "side": "long",
+   "pair": true,
+   "variants": [
+    {
+     "min_votes": 3
+    },
+    {
+     "min_votes": 2
+    },
+    {
+     "min_votes": 5
+    }
+   ]
+  },
+  {
+   "key": "const_share",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "share": 50,
+     "band": 20
+    },
+    {
+     "share": 38,
+     "band": 20
+    },
+    {
+     "share": 75,
+     "band": 20
+    },
+    {
+     "share": 50,
+     "band": 15
+    },
+    {
+     "share": 50,
+     "band": 30
+    }
+   ]
+  },
+  {
+   "key": "const_share",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "share": 50,
+     "band": 20
+    },
+    {
+     "share": 38,
+     "band": 20
+    },
+    {
+     "share": 75,
+     "band": 20
+    },
+    {
+     "share": 50,
+     "band": 15
+    },
+    {
+     "share": 50,
+     "band": 30
+    }
+   ]
+  },
+  {
+   "key": "donchian_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "enter": 55,
+     "exit": 20
+    },
+    {
+     "enter": 41,
+     "exit": 20
+    },
+    {
+     "enter": 83,
+     "exit": 20
+    },
+    {
+     "enter": 55,
+     "exit": 15
+    },
+    {
+     "enter": 55,
+     "exit": 30
+    }
+   ]
+  },
+  {
+   "key": "donchian_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "enter": 55,
+     "exit": 20
+    },
+    {
+     "enter": 41,
+     "exit": 20
+    },
+    {
+     "enter": 83,
+     "exit": 20
+    },
+    {
+     "enter": 55,
+     "exit": 15
+    },
+    {
+     "enter": 55,
+     "exit": 30
+    }
+   ]
+  },
+  {
+   "key": "sma_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 200
+    },
+    {
+     "period": 150
+    },
+    {
+     "period": 300
+    }
+   ]
+  },
+  {
+   "key": "sma_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 200
+    },
+    {
+     "period": 150
+    },
+    {
+     "period": 300
+    }
+   ]
+  },
+  {
+   "key": "rsi_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "high": 75,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 11,
+     "high": 75,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 21,
+     "high": 75,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 14,
+     "high": 56,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 14,
+     "high": 99,
+     "low": 45,
+     "stop": 2
+    }
+   ]
+  },
+  {
+   "key": "rsi_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "high": 75,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 11,
+     "high": 75,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 21,
+     "high": 75,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 14,
+     "high": 56,
+     "low": 45,
+     "stop": 2
+    },
+    {
+     "period": 14,
+     "high": 99,
+     "low": 45,
+     "stop": 2
+    }
+   ]
+  },
+  {
+   "key": "ichimoku",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "tenkan": 9,
+     "kijun": 26,
+     "senkou": 52
+    },
+    {
+     "tenkan": 7,
+     "kijun": 26,
+     "senkou": 52
+    },
+    {
+     "tenkan": 14,
+     "kijun": 26,
+     "senkou": 52
+    },
+    {
+     "tenkan": 9,
+     "kijun": 20,
+     "senkou": 52
+    },
+    {
+     "tenkan": 9,
+     "kijun": 39,
+     "senkou": 52
+    }
+   ]
+  },
+  {
+   "key": "ichimoku",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "tenkan": 9,
+     "kijun": 26,
+     "senkou": 52
+    },
+    {
+     "tenkan": 7,
+     "kijun": 26,
+     "senkou": 52
+    },
+    {
+     "tenkan": 14,
+     "kijun": 26,
+     "senkou": 52
+    },
+    {
+     "tenkan": 9,
+     "kijun": 20,
+     "senkou": 52
+    },
+    {
+     "tenkan": 9,
+     "kijun": 39,
+     "senkou": 52
+    }
+   ]
+  },
+  {
+   "key": "stoch_revert",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "smooth": 3,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 11,
+     "smooth": 3,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 21,
+     "smooth": 3,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 14,
+     "smooth": 2,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 14,
+     "smooth": 5,
+     "low": 20,
+     "high": 80
+    }
+   ]
+  },
+  {
+   "key": "stoch_revert",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "smooth": 3,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 11,
+     "smooth": 3,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 21,
+     "smooth": 3,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 14,
+     "smooth": 2,
+     "low": 20,
+     "high": 80
+    },
+    {
+     "period": 14,
+     "smooth": 5,
+     "low": 20,
+     "high": 80
+    }
+   ]
+  },
+  {
+   "key": "bb_breakout",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 20,
+     "k": 2
+    },
+    {
+     "period": 15,
+     "k": 2
+    },
+    {
+     "period": 30,
+     "k": 2
+    },
+    {
+     "period": 20,
+     "k": 1.5
+    },
+    {
+     "period": 20,
+     "k": 3
+    }
+   ]
+  },
+  {
+   "key": "bb_breakout",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 20,
+     "k": 2
+    },
+    {
+     "period": 15,
+     "k": 2
+    },
+    {
+     "period": 30,
+     "k": 2
+    },
+    {
+     "period": 20,
+     "k": 1.5
+    },
+    {
+     "period": 20,
+     "k": 3
+    }
+   ]
+  },
+  {
+   "key": "macd_trend",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 12,
+     "slow": 26,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 9,
+     "slow": 26,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 18,
+     "slow": 26,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 12,
+     "slow": 20,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 12,
+     "slow": 39,
+     "signal": 9,
+     "trend": 200
+    }
+   ]
+  },
+  {
+   "key": "macd_trend",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 12,
+     "slow": 26,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 9,
+     "slow": 26,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 18,
+     "slow": 26,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 12,
+     "slow": 20,
+     "signal": 9,
+     "trend": 200
+    },
+    {
+     "fast": 12,
+     "slow": 39,
+     "signal": 9,
+     "trend": 200
+    }
+   ]
+  },
+  {
+   "key": "adx_di",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "level": 25
+    },
+    {
+     "period": 11,
+     "level": 25
+    },
+    {
+     "period": 21,
+     "level": 25
+    },
+    {
+     "period": 14,
+     "level": 19
+    },
+    {
+     "period": 14,
+     "level": 38
+    }
+   ]
+  },
+  {
+   "key": "adx_di",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "level": 25
+    },
+    {
+     "period": 11,
+     "level": 25
+    },
+    {
+     "period": 21,
+     "level": 25
+    },
+    {
+     "period": 14,
+     "level": 19
+    },
+    {
+     "period": 14,
+     "level": 38
+    }
+   ]
+  },
+  {
+   "key": "roc_momentum",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 30
+    },
+    {
+     "period": 23
+    },
+    {
+     "period": 45
+    }
+   ]
+  },
+  {
+   "key": "roc_momentum",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 30
+    },
+    {
+     "period": 23
+    },
+    {
+     "period": 45
+    }
+   ]
+  },
+  {
+   "key": "ema_cross_fast",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 9,
+     "slow": 21
+    },
+    {
+     "fast": 7,
+     "slow": 21
+    },
+    {
+     "fast": 14,
+     "slow": 21
+    },
+    {
+     "fast": 9,
+     "slow": 16
+    },
+    {
+     "fast": 9,
+     "slow": 32
+    }
+   ]
+  },
+  {
+   "key": "ema_cross_fast",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "fast": 9,
+     "slow": 21
+    },
+    {
+     "fast": 7,
+     "slow": 21
+    },
+    {
+     "fast": 14,
+     "slow": 21
+    },
+    {
+     "fast": 9,
+     "slow": 16
+    },
+    {
+     "fast": 9,
+     "slow": 32
+    }
+   ]
+  },
+  {
+   "key": "rsi_trend",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "level": 50
+    },
+    {
+     "period": 11,
+     "level": 50
+    },
+    {
+     "period": 21,
+     "level": 50
+    },
+    {
+     "period": 14,
+     "level": 38
+    },
+    {
+     "period": 14,
+     "level": 70
+    }
+   ]
+  },
+  {
+   "key": "rsi_trend",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "level": 50
+    },
+    {
+     "period": 11,
+     "level": 50
+    },
+    {
+     "period": 21,
+     "level": 50
+    },
+    {
+     "period": 14,
+     "level": 38
+    },
+    {
+     "period": 14,
+     "level": 70
+    }
+   ]
+  }
+ ]
+}
