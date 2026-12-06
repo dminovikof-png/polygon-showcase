@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "exchange": "binance",
  "symbols": [
   "BTCUSDT",
@@ -1600,6 +1600,618 @@
     {
      "period": 14,
      "level": 70
+    }
+   ]
+  },
+  {
+   "key": "vp_trend",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180
+    },
+    {
+     "window": 135
+    },
+    {
+     "window": 270
+    }
+   ]
+  },
+  {
+   "key": "vp_trend",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180
+    },
+    {
+     "window": 135
+    },
+    {
+     "window": 270
+    }
+   ]
+  },
+  {
+   "key": "vp_trend_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180
+    },
+    {
+     "window": 135
+    },
+    {
+     "window": 270
+    }
+   ]
+  },
+  {
+   "key": "vp_trend_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180
+    },
+    {
+     "window": 135
+    },
+    {
+     "window": 270
+    }
+   ]
+  },
+  {
+   "key": "vp_val_revert",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180,
+     "offset": 0.5
+    },
+    {
+     "window": 135,
+     "offset": 0.5
+    },
+    {
+     "window": 270,
+     "offset": 0.5
+    },
+    {
+     "window": 180,
+     "offset": 0.38
+    },
+    {
+     "window": 180,
+     "offset": 0.75
+    }
+   ]
+  },
+  {
+   "key": "vp_vah_revert_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180,
+     "offset": 0.5
+    },
+    {
+     "window": 135,
+     "offset": 0.5
+    },
+    {
+     "window": 270,
+     "offset": 0.5
+    },
+    {
+     "window": 180,
+     "offset": 0.38
+    },
+    {
+     "window": 180,
+     "offset": 0.75
+    }
+   ]
+  },
+  {
+   "key": "vp_vah_breakout",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180,
+     "take": 3
+    },
+    {
+     "window": 135,
+     "take": 3
+    },
+    {
+     "window": 270,
+     "take": 3
+    },
+    {
+     "window": 180,
+     "take": 2.25
+    },
+    {
+     "window": 180,
+     "take": 4.5
+    }
+   ]
+  },
+  {
+   "key": "vp_vah_breakout",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180,
+     "take": 3
+    },
+    {
+     "window": 135,
+     "take": 3
+    },
+    {
+     "window": 270,
+     "take": 3
+    },
+    {
+     "window": 180,
+     "take": 2.25
+    },
+    {
+     "window": 180,
+     "take": 4.5
+    }
+   ]
+  },
+  {
+   "key": "vp_val_breakdown_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180,
+     "take": 3
+    },
+    {
+     "window": 135,
+     "take": 3
+    },
+    {
+     "window": 270,
+     "take": 3
+    },
+    {
+     "window": 180,
+     "take": 2.25
+    },
+    {
+     "window": 180,
+     "take": 4.5
+    }
+   ]
+  },
+  {
+   "key": "vp_val_breakdown_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "window": 180,
+     "take": 3
+    },
+    {
+     "window": 135,
+     "take": 3
+    },
+    {
+     "window": 270,
+     "take": 3
+    },
+    {
+     "window": 180,
+     "take": 2.25
+    },
+    {
+     "window": 180,
+     "take": 4.5
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_bull",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 11,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 21,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 2,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 5,
+     "take": 2
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_bull",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 11,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 21,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 2,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 5,
+     "take": 2
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_bear_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 11,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 21,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 2,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 5,
+     "take": 2
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_bear_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 11,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 21,
+     "right": 3,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 2,
+     "take": 2
+    },
+    {
+     "period": 14,
+     "right": 5,
+     "take": 2
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_hidden",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 11,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 21,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 150,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 300,
+     "trail": 3
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_hidden",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 11,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 21,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 150,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 300,
+     "trail": 3
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_hidden_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 11,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 21,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 150,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 300,
+     "trail": 3
+    }
+   ]
+  },
+  {
+   "key": "div_rsi_hidden_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "period": 14,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 11,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 21,
+     "trend": 200,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 150,
+     "trail": 3
+    },
+    {
+     "period": 14,
+     "trend": 300,
+     "trail": 3
+    }
+   ]
+  },
+  {
+   "key": "div_obv_bull",
+   "tf": "1D",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "right": 3,
+     "take": 2
+    },
+    {
+     "right": 2,
+     "take": 2
+    },
+    {
+     "right": 5,
+     "take": 2
+    },
+    {
+     "right": 3,
+     "take": 1.5
+    },
+    {
+     "right": 3,
+     "take": 3
+    }
+   ]
+  },
+  {
+   "key": "div_obv_bull",
+   "tf": "4h",
+   "side": "long",
+   "pair": false,
+   "variants": [
+    {
+     "right": 3,
+     "take": 2
+    },
+    {
+     "right": 2,
+     "take": 2
+    },
+    {
+     "right": 5,
+     "take": 2
+    },
+    {
+     "right": 3,
+     "take": 1.5
+    },
+    {
+     "right": 3,
+     "take": 3
+    }
+   ]
+  },
+  {
+   "key": "div_obv_bear_short",
+   "tf": "1D",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "right": 3,
+     "take": 2
+    },
+    {
+     "right": 2,
+     "take": 2
+    },
+    {
+     "right": 5,
+     "take": 2
+    },
+    {
+     "right": 3,
+     "take": 1.5
+    },
+    {
+     "right": 3,
+     "take": 3
+    }
+   ]
+  },
+  {
+   "key": "div_obv_bear_short",
+   "tf": "4h",
+   "side": "short",
+   "pair": false,
+   "variants": [
+    {
+     "right": 3,
+     "take": 2
+    },
+    {
+     "right": 2,
+     "take": 2
+    },
+    {
+     "right": 5,
+     "take": 2
+    },
+    {
+     "right": 3,
+     "take": 1.5
+    },
+    {
+     "right": 3,
+     "take": 3
     }
    ]
   }
